@@ -65,7 +65,7 @@ const toggleReminder = (reminder) => {
 
     try {
       const response = await fetch(
-        'http://localhost:5000/api/credit/analyze',
+        'https://creditlift.onrender.com/api/credit/analyze',
         {
           method: 'POST',
           headers: {
